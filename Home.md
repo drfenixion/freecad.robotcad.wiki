@@ -1,4 +1,4 @@
-https://github.com/galou/freecad.cross/wiki - upstream docs. Must have to read for use "Set placement" tool and also my tips below.
+https://github.com/galou/freecad.cross/wiki - upstream docs. Must have to read for using of "Set placement" tool and also my tips below.
 
 # Tips for "Set placement" tool.
 It is better to use centered bodies (parent (where link must be connected to his parent link) LCS at 0.0 coordinate of axis).
