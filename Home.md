@@ -5,7 +5,7 @@ It is better to use centered bodies (parent (where link must be connected to his
 Using of not centered links forces you to use "Set mounted placement of child link", it is ok but more actions.
 
 Also is better to use same direction of LCS for links.
-Using of diffent direction LCS can confuse you then you will use "Set Placement" tool becuse you will need to search correct combination of selection (child-parent link, child-parent LCS, etc). Inertia attachment type with same direction works for me.
+Using of diffent direction LCS can confuse you then you will use "Set Placement" tool becuse you will need to search correct combination of selection (child-parent link, child-parent LCS, etc). Inertia attachment type with same direction works well for me.
 
 This tips will let you do less actions of setting Set placement of Joints, links.
 
