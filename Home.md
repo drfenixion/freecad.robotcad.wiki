@@ -10,7 +10,7 @@ Using of diffent direction LCS can confuse you then you will use "Set Placement"
 This tips will let you do less actions of setting Set placement of Joints, links.
 
 ## Worked ways to use "Set Placement" tool:
-1)
+## 1)
 ### Set mounted placement of child link.
 Select: child link, parent link, parent LCS of child link (where child must be connected to parent link)). Click to Set Placement tool. Your Mounted placement will setted to your LCS. It is needed to positioning joint inside child link.
 If you use centered links with parent LCS at 0.0 coordinate of axis and correct orientation angle of body at modeling stage this step no need.
@@ -18,7 +18,7 @@ If you use centered links with parent LCS at 0.0 coordinate of axis and correct 
 ### Set joint placement.
 Select: join, parent LCS of parent link, child LCS of parent link (where parent must be connected to child link). Click to Set placement tool.
 
-2)
+## 2)
 ### Set mounted placement of child link.
 Same as in firts way.
 
