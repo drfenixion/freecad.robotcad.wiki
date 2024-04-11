@@ -38,4 +38,5 @@ How you can see first way is shorter.
 1. Collision object must be wraped by Part and therefore collsion link should targets to Part. Direct linking to collision object lead generating wrong placement of collision.
 
 Tip: you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element (disabled by default). After linking collisions enable "Show Collisions" for checking correctness of collisions in FreeCAD.
+
 If you clear Collision property of Link and want to see what collision link also deleted turn off/turn on "Show Collisions" of Robot.
