@@ -34,5 +34,5 @@ How you can see first way is shorter.
 
 # Rules of making correct collisions:
 
-1. Collision object must be built from origin object of Visual (or Real) not from link of Visal (or Real) .
-1. Collision objects must be wraped by Part and therefore collsion link should targets to to Part. Direct linking to collision object lead generating wrong placement of collision link.
+1. Collision object must be built from origin object of Visual (or Real) not from link of Visual (or Real) .
+1. Collision objects must be wraped by Part and therefore collsion link should targets to Part. Direct linking to collision object lead generating wrong placement of collision.
