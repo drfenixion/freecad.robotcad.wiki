@@ -38,7 +38,6 @@ How you can see first way is shorter.
 1. Collision object must be wraped by Part and therefore collsion link should targets to Part. Direct linking to collision object lead generating wrong placement of collision.
 
 Like this.
-Correct collision making
 ![Correct collision making](https://github.com/drfenixion/freecad.cross/assets/13005708/9aaf0815-e35a-4277-bca9-0cd75bedea49)
 
 
