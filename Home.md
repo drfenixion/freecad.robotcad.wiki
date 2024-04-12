@@ -9,7 +9,7 @@ OVERCROSS
 Create Collisions based on tool - bounded box (or sphere, cylinder) of Real object wrapped by Part (Std_Part) (name part like - collision_element_name). 
 1. Fill Links properties: Real, Visual, Collision
 **Tip:** Real and Visual can be same object.
-1. Fill joints with links (parent, child)
+1. Fill Joints with Links (parent, child)
 1. Do "Set placement" of "Mounted placement" of child link (optional).
 1. Do "Set placement" of joint.  
 1. Choose material of whole robot or individual links
