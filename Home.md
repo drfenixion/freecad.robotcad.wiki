@@ -18,9 +18,9 @@ Create Collisions based on tool - bounded box (or sphere, cylinder) of Real obje
 
 You can see an example of made project by using robot_5r from [Example](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#example)
 
-# Tips for "Set placement" tool.
+# "Set placement" tool.
 ### Upstream docs
-https://github.com/galou/freecad.cross/wiki - should to read for using of "Set placement" tool and also my tips below.
+[Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - should to read and also my tips below.
 
 It is better to use centered bodies (parent (where link must be connected to his parent link) LCS at 0.0 coordinate of axis).
 Using of not centered links forces you to use "Set mounted placement of child link", it is ok but more actions.
