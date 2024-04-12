@@ -50,8 +50,6 @@ Select: join, parent LCS of child link, child LCS of parent link (where parent m
 Select: parent link, child link, parent LCS of child link (where is child must be connected to parent link)). Click to Set Placement tool.
 This step may be not necessary if child link is centered and corrent oriented.
 
-How you can see first way is shorter.
-
 # Rules of making correct collisions:
 
 1. Collision object must be built from origin object of Visual (or Real) not from link of Visual (or Real) .
