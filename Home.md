@@ -43,7 +43,7 @@ Like this.
 
 **Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element (disabled by default). After linking collisions enable "Show Collisions" for checking correctness of collisions in FreeCAD.
 
-If you clear Collision property of Link and want to see what collision link also deleted turn off/turn on "Show Collisions" of Robot.
+If you clear Collision property of Link and want to see what collision link also deleted turn off/turn on "Show Collisions" of Robot. It will deleted and recreated collision links by filled Collision properties (just for visual control).
 
 # Auto calculation mass and inertia
 1. Choose material of whole robot or individual link by tool - "Set material to whole robot or link".
