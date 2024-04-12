@@ -1,6 +1,6 @@
 # Common usage plan
 PartDesign.
-1. Create robot parts with body and LCS (local coordinate system) of joint places. 
+1. Create robot Parts (Std_Part) with body and LCS (local coordinate system) of joint places. 
 
 OVERCROSS
 1. Create Robot 
