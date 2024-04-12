@@ -1,7 +1,27 @@
-# Upstream docs
-https://github.com/galou/freecad.cross/wiki - should to read for using of "Set placement" tool and also my tips below.
+# Common usage plan
+PartDesign.
+1. Create parts with LCS (local coordinate system) of joint places. 
+
+OVERCROSS
+1. Create Robot 
+1. Create Links and Joints. 
+**Tip:** enable "show all" in links properties and fill Label and Label2 (Label 2 used as name of link in joint and as fixed_frame in RViz if link is root).
+Create Collisions based on tool - bounded box (or sphere, cylinder) of Real object wrapped by Part (Std_Part) (name part like - collision_element_name). 
+1. Fill Links properties: Real, Visual, Collision
+**Tip:** Real and Visual can be same object.
+1. Fill joints with links (parent, child)
+1. Do "Set placement" of "Mounted placement" of child link (optional).
+1. Do "Set placement" of joint.  
+1. Choose material of whole robot or individual links
+1. Use mass and inertia auto calculation tool
+1. Export URDF (it will create ROS 2 package with launchers for RViz and Gazebo). 
+
+You can see an example of made project by using robot_5r from [Example](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#example)
 
 # Tips for "Set placement" tool.
+### Upstream docs
+https://github.com/galou/freecad.cross/wiki - should to read for using of "Set placement" tool and also my tips below.
+
 It is better to use centered bodies (parent (where link must be connected to his parent link) LCS at 0.0 coordinate of axis).
 Using of not centered links forces you to use "Set mounted placement of child link", it is ok but more actions.
 
