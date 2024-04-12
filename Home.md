@@ -52,8 +52,8 @@ This step may be not necessary if child link is centered and corrent oriented.
 
 # Rules of making correct collisions:
 
-1. Collision object must be built from origin object of Visual (or Real) not from link of Visual (or Real) .
-1. Collision object must be wraped by Part and therefore collsion link should targets to Part. Direct linking to collision object lead generating wrong placement of collision.
+1. Collision object must be built from origin object of Real not from link of Real.
+1. Collision object must be wraped by Part and therefore collision link should targets to Part. Direct linking to collision object lead to generating wrong placement of collision.
 
 Like this.
 ![Correct collision making](https://github.com/drfenixion/freecad.cross/assets/13005708/9aaf0815-e35a-4277-bca9-0cd75bedea49)
