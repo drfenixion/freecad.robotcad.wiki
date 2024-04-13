@@ -73,4 +73,5 @@ It is all you need to do for calculating mass and inertia.
 
 # Big instruction with a lot of screenshots about making 4 wheels robot (russian language, available only to donors)
 Although the screenshots highlight the places where you need to click.
+
 [OVERCROSS - инструкция - по шагам до ROS 2 пакета.](https://vk.com/@-219386643-overcross-robot-po-shagam-do-ros-2-paketa-mnogo-skrinshoto)
