@@ -39,7 +39,7 @@ Select: join, parent LCS of parent link, child LCS of parent link (where parent 
 ### Set mounted placement.
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
 
-Also with "Set placement" - select link, select LCS (point where joint should coonect to link), any with zero placement (it can be LCS at same object but in zero placement). Click to Set placement tool.
+Also with "Set placement" - select link, select LCS (point where joint should connect to link), any with zero placement (it can be LCS at same object but in zero placement). Click to Set placement tool.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
