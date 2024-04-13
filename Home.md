@@ -37,7 +37,8 @@ This tips will let you do less actions of setting Set placement of Joints, links
 Select: join, parent LCS of parent link, child LCS of parent link (where parent must be connected to child link). Click to Set placement tool.
 
 ### Set mounted placement.
-You can directly change MountedPlacement of links (click at ellipsis at property, change and click at apply)
+You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
+Also with "Set placement" - select link, select LCS (point where joint should coonect to link), any with zero placement (it can be LCS at same object but in zero placement). Click to Set placement tool.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
@@ -47,9 +48,7 @@ You can directly change MountedPlacement of links (click at ellipsis at property
 Select: join, parent LCS of child link, child LCS of parent link (where parent must be connected to child link). Click to Set placement tool.
 
 ### Set mounted placement
-You can directly change MountedPlacement of links (click at ellipsis at property, change and click at apply)
-
-[setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
+Same as in first way.
 
 # Rules of making correct collisions:
 
