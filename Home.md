@@ -32,23 +32,20 @@ This tips will let you do less actions of setting Set placement of Joints, links
 
 ## Worked ways to use "Set Placement" tool:
 ## 1 way
-### Set mounted placement of child link.
-Select: child link, parent link, parent LCS of child link (where child must be connected to parent link)). Click to Set Placement tool. Your Mounted placement will setted to your LCS. It is needed to positioning joint inside child link.
-If you use centered links with parent LCS at 0.0 coordinate of axis and correct orientation angle of body at modeling stage this step no need.
 
 ### Set joint placement.
 Select: join, parent LCS of parent link, child LCS of parent link (where parent must be connected to child link). Click to Set placement tool.
 
+### Set mounted placement.
+[setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
+
 ## 2 way
-### Set mounted placement of child link.
-Same as in firts way.
 
 ### Set joint placement.
 Select: join, parent LCS of child link, child LCS of parent link (where parent must be connected to child link). Click to Set placement tool.
 
-### Set mounted placement of parent link.
-Select: parent link, child link, parent LCS of child link (where is child must be connected to parent link)). Click to Set Placement tool.
-This step may be not necessary if child link is centered and corrent oriented.
+### Set mounted placement
+[setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
 # Rules of making correct collisions:
 
