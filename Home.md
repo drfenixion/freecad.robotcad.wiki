@@ -72,4 +72,5 @@ It is all you need to do for calculating mass and inertia.
 **Tip:**: Setted inertia can be very small and you will not see it in link properties (because of limit on the number of decimal places), but you must see mass after successed inertia calculation. Also command will throw red messages if something wend wrong.
 
 # Big instruction with a lot of screenshots about making 4 wheels robot (russian language, available only to donors)
+Although the screenshots highlight the places where you need to click.
 [OVERCROSS - инструкция - по шагам до ROS 2 пакета.](https://vk.com/@-219386643-overcross-robot-po-shagam-do-ros-2-paketa-mnogo-skrinshoto)
