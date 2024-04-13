@@ -22,7 +22,7 @@ You can see an example of made project by using robot_5r from [Example](https://
 ### Upstream docs
 [Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - should to read and also my tips below.
 
-It is better to use centered bodies (parent (where link must be connected to his parent link) LCS at 0.0 coordinate of axis).
+It is better to use centered bodies (parent LCS at 0.0 coordinate of axis).
 Using of not centered links forces you to use "Set mounted placement", it is ok but more actions.
 
 If you use face for reference for LCS - Inertia attachment type with same direction (as LCS of parent link) works well for me.
