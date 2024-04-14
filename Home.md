@@ -7,7 +7,7 @@ OVERCROSS
 1. Create Robot 
 1. Create Links and Joints. 
 **Tip:** enable "show all" in links properties and fill Label and Label2 (Label 2 used as name of link in joint and as fixed_frame in RViz if link is root).
-Create Collisions based on tool - bounded box (or sphere, cylinder) of Real object wrapped by Part (Std_Part) (name part like - collision_element_name). 
+1. Create Collisions based on tool - bounded box (or sphere, cylinder) of Real object wrapped by Part (Std_Part) (name part like - collision_element_name). 
 1. Fill Links properties: Real, Visual, Collision
 **Tip:** Real and Visual can be same object.
 1. Fill Joints with Links (parent, child)
