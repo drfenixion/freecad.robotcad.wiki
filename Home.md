@@ -11,8 +11,9 @@ Create Collisions based on tool - bounded box (or sphere, cylinder) of Real obje
 1. Fill Links properties: Real, Visual, Collision
 **Tip:** Real and Visual can be same object.
 1. Fill Joints with Links (parent, child)
-1. Do "Set placement" of "Mounted placement" of child link (optional).
 1. Do "Set placement" of joint.  
+1. Do "Set placement" of "Mounted placement" of child link (optional).
+1. Correct orientation of joint Origin (optional).
 1. Choose material of whole robot or individual links
 1. Use mass and inertia auto calculation tool
 1. Export URDF (it will create ROS 2 package with launchers for RViz and Gazebo). 
