@@ -15,7 +15,7 @@ OVERCROSS
 1. Do "Set placement" of "Mounted placement" of child link (optional).
 1. Correct orientation of joint Origin (optional).
 1. Choose material of whole robot or individual links
-1. Use mass and inertia auto calculation tool
+1. Use mass and inertia auto calculation tool. **Tip:** Do it before export (because project changes can influence to inertia).
 1. Export URDF (it will create ROS 2 package with launchers for RViz and Gazebo). 
 
 You can see an example of made project by using robot_5r from [Example](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#example)
