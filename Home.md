@@ -52,6 +52,8 @@ Select: join, parent LCS of child link, child LCS of parent link (where parent m
 ### Set mounted placement
 Same as in first way.
 
+**Tip:** If you did not choose right oriented LCS for joint placement you can directly change origin orientation after "Set joint placement". But better to use well orinted LCS.
+
 # Rules of making correct collisions:
 
 1. Collision object must be built from origin object of Real not from link of Real.
