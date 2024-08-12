@@ -32,7 +32,7 @@ Using of not centered links forces you to use set "Mounted placement" of link, i
 Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS to face.
 
 
-### Set Mounted placement of Link (point where joint must be connected to this link with needed orientation).
+### Set Mounted placement of Link (point where joint must be connected to this link with needed orientation of link).
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
 
 Also with "Set placement" - select link, select LCS, any object with zero placement (it can be LCS at same object but in zero placement). Click to Set placement - as system tool.
