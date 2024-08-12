@@ -29,7 +29,7 @@ You can see an example of made project by using robot_5r from [Example](https://
 It is better to use centered bodies (parent LCS at 0.0 coordinate of axis).
 Using of not centered links forces you to use setting of "Mounted placement" of link, it is ok but more actions.
 
-Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS to face.
+Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS on face.
 
 
 ### **Set Mounted placement of Link** (point where joint must be connected to this link with needed orientation of link).
