@@ -32,28 +32,16 @@ If you use face for reference for LCS - Inertia attachment type with same direct
 
 This tips will let you do less actions of setting Set placement of Joints, links.
 
-## Worked ways to use "Set Placement" tool:
-## 1 way
 
-### Set joint placement.
-Select: join, parent LCS of parent link, child LCS of parent link (where parent must be connected to child link). Click to Set placement tool.
-
-### Set mounted placement.
+### Set Mounted placement of Link (point where joint must be connected to this link with needed orientation).
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
 
-Also with "Set placement" - select link, select LCS (point where joint must be connected to link with needed orientation), any with zero placement (it can be LCS at same object but in zero placement). Click to Set placement tool.
+Also with "Set placement" - select link, select LCS, any object with zero placement (it can be LCS at same object but in zero placement). Click to Set placement - as system tool.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
-## 2 way
+### Set Origin of Join (placement of the joint relative to the parent link)
 
-### Set joint placement.
-Select: join, parent LCS of child link, child LCS of parent link (where parent must be connected to child link). Click to Set placement tool.
-
-### Set mounted placement
-Same as in first way.
-
-**Tip:** If you did not choose right oriented LCS for joint placement you can directly change origin orientation after "Set joint placement". But better to use well orinted LCS.
 
 # Rules of making correct collisions:
 
