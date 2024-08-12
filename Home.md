@@ -43,8 +43,6 @@ Select (with pressed Ctrl):
 
 Source LCS will be moved to position and orientation of the joint or any other selected object. 
 
-[setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
-
 ### **Set Origin of join**
 The Origin property of the joint, which will then be the origin tag of the export URDF. Origin is transform from parent link.
 
