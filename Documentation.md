@@ -36,6 +36,7 @@ Usage of face as reference for LCS - "Inertia" attachment type can help in some 
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
 
 Automatic way.
+
 "Set placement - as system" - select link, select LCS (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), any object with zero placement (it can be LCS at same object but in zero placement). Click to "Set placement - as system" tool.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
