@@ -33,7 +33,7 @@ The MountedPlacement is used to bring the shapes that constitute the link to the
 
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
 
-Automatic way of Mounting placement of link.
+Automatic way of setting MountedPlacement of link.
 
 **"Set placement - as system"** - (with pressed Ctrl) select link, select LCS (source) (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), joint (source LCS will moved to position and orientation of Joint) or any object. Click to **"Set placement - as system"** tool.
 
@@ -41,6 +41,10 @@ Automatic way of Mounting placement of link.
 
 ### **Set Origin of join**
 The Origin property of the joint, which will then be the origin tag of the export URDF. Origin is transform from parent link.
+
+You can directly change Origin of joints (click to ellipsis at property, change and click to apply).
+
+Automatic way of setting Origin of joint.
 
 **"Set placement - as system"** - (with pressed Ctrl) select joint, select LCS (source) in child Link , select LCS (target) anywhere (f.e. in parent link). Click to **"Set placement - as system"** tool. Source LCS and related joint will moved to position and orientation of target LCS. 
 
