@@ -1,12 +1,12 @@
 # Common usage plan
 
-### PartDesign
+### PartDesign workbench
 1. Create robot Parts (Std_Part) with body (PartDesign_Body) and LCS (local coordinate system) of joint places. 
 Like this - ![parts](https://github.com/drfenixion/freecad.overcross/assets/13005708/cbf7a522-05da-4fb1-9b06-86da7d7d15ce)
 You can import parts from other CAD (FreeCAD supports a lot of formats).
 
 
-### OVERCROSS
+### RobotCAD (OVERCROSS) workbench
 1. Create Robot 
 1. Create Links and Joints. 
 **Tip:** enable "show all" in links properties and fill Label and Label2 (Label 2 used as name of link in joint and as fixed_frame in RViz if link is root).
