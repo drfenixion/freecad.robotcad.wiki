@@ -32,7 +32,7 @@ Using of not centered links forces you to use setting of "Mounted placement" of 
 Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS on face.
 
 
-### **Set MountedPlacement of Link**.
+### **Set MountedPlacement of link**.
 The MountedPlacement is used to bring the shapes that constitute the link to the correct position. This placement is the transform from the origin of the shape to the location of the joint that is parent of this link.
 
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
@@ -43,7 +43,7 @@ Automatic way of Mounting placement of link.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
-### **Set Origin of Join**
+### **Set Origin of join**
 The Origin property of the joint, which will then be the origin tag of the export URDF. Origin is transform from parent link.
 
 **"Set placement - as system"** - (with pressed Ctrl) select joint, select LCS (source) in child Link , select LCS (target) anywhere (f.e. in parent link). Click to **"Set placement - as system"** tool. Source LCS and related joint will moved to position and orientation of target LCS. 
