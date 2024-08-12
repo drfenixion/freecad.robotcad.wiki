@@ -23,7 +23,7 @@ You can see an example of made project by using robot_5r from [Example](https://
 
 # "Set placement" tool.
 ### Upstream docs
-[Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without but without any drawbacks.
+[Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without any drawbacks.
 
 It is better to use centered bodies (parent LCS at 0.0 coordinate of axis).
 Using of not centered links forces you to use "Set mounted placement", it is ok but more actions.
