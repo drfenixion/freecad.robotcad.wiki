@@ -26,9 +26,9 @@ You can see an example of made project by using robot_5r from [Example](https://
 [Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without any drawbacks.
 
 It is better to use centered bodies (parent LCS at 0.0 coordinate of axis).
-Using of not centered links forces you to use "Set mounted placement", it is ok but more actions.
+Using of not centered links forces you to use set "Mounted placement" of link, it is ok but more actions.
 
-If you use face for reference for LCS - Inertia attachment type with same direction (as LCS of parent link) works well for me.
+Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS to face.
 
 This tips will let you do less actions of setting Set placement of Joints, links.
 
