@@ -32,16 +32,16 @@ Using of not centered links forces you to use set "Mounted placement" of link, i
 Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS to face.
 
 
-### Set Mounted placement of Link (point where joint must be connected to this link with needed orientation of link).
+### **Set Mounted placement of Link** (point where joint must be connected to this link with needed orientation of link).
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
 
-####Automatic way.
-"Set placement - as system" - select link, select LCS (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), any object with zero placement (it can be LCS at same object but in zero placement). Click to "Set placement - as system" tool.
+Automatic way of Mounting placement of link.
+**"Set placement - as system"** - (with pressed Ctrl) select link, select LCS (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), any object with zero placement (it can be LCS at same object but in zero placement). Click to **"Set placement - as system"** tool.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
-### Set Origin of Join (placement of the joint relative to the parent link)
-
+### **Set Origin of Join** (placement of the joint relative to the parent link)
+**"Set placement - as system"** - (with pressed Ctrl) select joint, select LCS (source) in child Link , select LCS (target) anywhere (f.e. in parent link). Click to **"Set placement - as system"** tool. Source LCS and related joint will moved to position and orientation of target LCS. 
 
 # Rules of making correct collisions:
 
