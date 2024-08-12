@@ -13,7 +13,7 @@ Like this - ![parts](https://github.com/drfenixion/freecad.overcross/assets/1300
 1. Fill Links properties: Real, Visual, Collision
 **Tip:** Real and Visual can be same object.
 1. Fill Joints with Links (parent, child)
-1. Do "Set placement" of "Mounted placement" of link (optional). It need if zero coordinate of object not at joint connection place.
+1. Do "Set placement" of "Mounted placement" of link (optional). This is necessary if the zero coordinate of the object is not at the junction.
 1. Do "Set placement" of "Origin" of joint.  
 1. Choose material of whole robot or individual links
 1. Use mass and inertia auto calculation tool. **Tip:** Do it before export (because project changes can influence to inertia).
