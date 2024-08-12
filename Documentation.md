@@ -35,7 +35,7 @@ You can directly change MountedPlacement of links (click to ellipsis at property
 
 Automatic way of setting MountedPlacement of link by **"Set placement - as system"** tool.
 
-(with pressed Ctrl) select link, select LCS (source) (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), joint (source LCS will moved to position and orientation of Joint) or any object. Click to **"Set placement - as system"** tool.
+(with pressed Ctrl) select: link, LCS (source) (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), joint or any object (source LCS will moved to position and orientation of the joint or any other selected objct). Click to **"Set placement - as system"** tool.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
