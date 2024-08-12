@@ -21,7 +21,7 @@ Like this - ![parts](https://github.com/drfenixion/freecad.overcross/assets/1300
 
 You can see an example of made project by using robot_5r from [Example](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#example)
 
-# "Set placement" tool.
+# "Set placement - as system" tool.
 ### Upstream docs
 [Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without any drawbacks.
 
