@@ -41,7 +41,7 @@ Select (with pressed Ctrl):
 1. joint or any object
 1. Click to **"Set placement - as system"** tool.
 
-Source LCS will moved to position and orientation of the joint or any other selected object. 
+Source LCS will be moved to position and orientation of the joint or any other selected object. 
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
@@ -58,7 +58,7 @@ Select (with pressed Ctrl):
 1. select LCS (target) anywhere (f.e. in parent link).
 1. Click to **"Set placement - as system"** tool.
 
-Source LCS and related joint will moved to position and orientation of target LCS. 
+Source LCS and related joint will be moved to position and orientation of target LCS. 
 
 # Rules of making correct collisions:
 
