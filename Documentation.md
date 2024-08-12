@@ -25,6 +25,7 @@ You can see an example of made project by using robot_5r from [Example](https://
 ### Upstream docs
 [Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without any drawbacks.
 
+### Tips:
 It is better to use centered bodies (parent LCS at 0.0 coordinate of axis).
 Using of not centered links forces you to use set "Mounted placement" of link, it is ok but more actions.
 
