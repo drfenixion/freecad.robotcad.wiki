@@ -23,7 +23,7 @@ You can see an example of made project by using robot_5r from [Example](https://
 
 # "Set placement - as system" tool.
 ### Upstream docs
-[Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without any drawbacks.
+[Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without some drawbacks.
 
 ### Tips:
 Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS on face.
