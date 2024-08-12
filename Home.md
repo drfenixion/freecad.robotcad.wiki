@@ -35,11 +35,11 @@ You can directly change MountedPlacement of links (click to ellipsis at property
 
 Automatic way of setting MountedPlacement of link by **"Set placement - as system"** tool.
 
-Select (with pressed Ctrl): 
-1. link, 
-1. LCS (source) (point where joint must be connect to shape of this link, orientation of LCS will be orientation of this link), 
-1. joint or any object
-1. Click to **"Set placement - as system"** tool.
+**Select** (with pressed Ctrl): 
+1. **link**, 
+1. **LCS** (source) (point where joint must be connect to shape of this link, orientation of LCS will be orientation of this link), 
+1. **joint** or any object (f.e. LCS)
+1. **Click to** **"Set placement - as system"** tool.
 
 Source LCS will be moved to position and orientation of the joint or any other selected object. 
 
@@ -50,11 +50,11 @@ You can directly change Origin of joints (click to ellipsis at property, change 
 
 Automatic way of setting Origin of joint by **"Set placement - as system"** tool.
 
-Select (with pressed Ctrl):
-1. joint,
-1. select LCS (source) in child Link,
-1. select LCS (target) anywhere (f.e. in parent link).
-1. Click to **"Set placement - as system"** tool.
+**Select** (with pressed Ctrl):
+1. **joint**,
+1. **LCS** (source) in child Link,
+1. **LCS** (target) anywhere (f.e. in parent link).
+1. **Click to** **"Set placement - as system"** tool.
 
 Source LCS and related joint will be moved to position and orientation of target LCS. 
 
