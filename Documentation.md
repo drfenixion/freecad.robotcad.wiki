@@ -37,7 +37,7 @@ Automatic way of setting MountedPlacement of link by **"Set placement - as syste
 
 Select (with pressed Ctrl): 
 1. link, 
-1. LCS (source) (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), 
+1. LCS (source) (point where joint must be connect to shape of this link, orientation of LCS will be orientation of this link), 
 1. joint or any object
 1. Click to **"Set placement - as system"** tool.
 
