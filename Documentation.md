@@ -33,9 +33,9 @@ The MountedPlacement is used to bring the shapes that constitute the link to the
 
 You can directly change MountedPlacement of links (click to ellipsis at property, change and click to apply).
 
-Automatic way of setting MountedPlacement of link.
+Automatic way of setting MountedPlacement of link by **"Set placement - as system"** tool.
 
-**"Set placement - as system"** - (with pressed Ctrl) select link, select LCS (source) (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), joint (source LCS will moved to position and orientation of Joint) or any object. Click to **"Set placement - as system"** tool.
+(with pressed Ctrl) select link, select LCS (source) (point where joint must be connect to this link, orientation of LCS will be orientation of this link relative to joint), joint (source LCS will moved to position and orientation of Joint) or any object. Click to **"Set placement - as system"** tool.
 
 [setting the mountedplacement property of links](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement#setting-the-mountedplacement-property-of-links)
 
@@ -44,9 +44,9 @@ The Origin property of the joint, which will then be the origin tag of the expor
 
 You can directly change Origin of joints (click to ellipsis at property, change and click to apply).
 
-Automatic way of setting Origin of joint.
+Automatic way of setting Origin of joint by **"Set placement - as system"** tool.
 
-**"Set placement - as system"** - (with pressed Ctrl) select joint, select LCS (source) in child Link , select LCS (target) anywhere (f.e. in parent link). Click to **"Set placement - as system"** tool. Source LCS and related joint will moved to position and orientation of target LCS. 
+(with pressed Ctrl) select joint, select LCS (source) in child Link , select LCS (target) anywhere (f.e. in parent link). Click to **"Set placement - as system"** tool. Source LCS and related joint will moved to position and orientation of target LCS. 
 
 # Rules of making correct collisions:
 
