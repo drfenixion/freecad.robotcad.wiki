@@ -14,8 +14,8 @@ You can also import parts from other CAD systems (FreeCAD supports many formats)
 1. Fill Links properties: Real, Visual, Collision
 **Tip:** Real and Visual can be same object.
 1. Fill Joints with Links (parent, child)
-1. Do "Set placement" of "Mounted placement" of link (optional). This is necessary if the zero coordinate of the object is not at the junction position or necessary to correct orientation of link.
 1. Do "Set placement" of "Origin" of joint.  
+1. Do "Set placement" of "Mounted placement" of link (optional). This is necessary if the zero coordinate of the object is not at the junction position or necessary to correct orientation of link.
 1. Choose material of whole robot or individual links
 1. Use mass and inertia auto calculation tool. **Tip:** Do it before export (because project changes can influence to inertia).
 1. Export URDF (it will create ROS 2 package with launchers for RViz and Gazebo). 
