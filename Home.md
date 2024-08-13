@@ -72,11 +72,11 @@ RobotCAD will create collision link with correct placement if you enable - "Show
 Like this.
 ![Correct collision making](https://github.com/drfenixion/freecad.cross/assets/13005708/9aaf0815-e35a-4277-bca9-0cd75bedea49)
 
-I plan to automate collision creating in future.
-
 **Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element (disabled by default). After linking collisions enable "Show Collisions" for checking correctness of collisions in FreeCAD.
 
 If you clear Collision property of Link and want to see what collision link also deleted turn off/turn on "Show Collisions" of Robot. It will deleted and recreated collision links by filling Collision properties (for visual control).
+
+I plan to automate collision creating in future.
 
 # Auto calculation mass and inertia
 1. Choose material of whole robot or individual link by tool - "Set material to whole robot or link".
