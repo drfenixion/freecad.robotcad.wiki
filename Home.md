@@ -31,6 +31,21 @@ New tool "Set placement - as system" works in a similar way but always transfer 
 ### Tips:
 Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS on face.
 
+### **Set Origin of join**
+The Origin property of the joint, which will then be the origin tag of the export URDF. Origin is joint transform from parent link.
+
+You can directly change Origin of joints (click to ellipsis at property, change and click to apply).
+
+Automatic way of setting Origin of joint by **"Set placement - as system"** tool.
+
+**Select** (with pressed Ctrl):
+1. **joint**,
+1. **LCS** (source) in child Link,
+1. **LCS** (target) anywhere (f.e. in parent link).
+1. **Click to** **"Set placement - as system"** tool.
+
+Source LCS and related joint will be moved to position and orientation of target LCS. 
+
 ### **Set MountedPlacement of link**.
 The MountedPlacement is used to bring the shapes that constitute the link to the correct position. This placement is the transform from the origin of the shape to the location of the joint that is parent of this link.
 
@@ -45,21 +60,6 @@ Automatic way of setting MountedPlacement of link by **"Set placement - as syste
 1. **Click to** **"Set placement - as system"** tool.
 
 Source LCS and related link will be moved to position and orientation of the joint or any other selected object. 
-
-### **Set Origin of join**
-The Origin property of the joint, which will then be the origin tag of the export URDF. Origin is transform from parent link.
-
-You can directly change Origin of joints (click to ellipsis at property, change and click to apply).
-
-Automatic way of setting Origin of joint by **"Set placement - as system"** tool.
-
-**Select** (with pressed Ctrl):
-1. **joint**,
-1. **LCS** (source) in child Link,
-1. **LCS** (target) anywhere (f.e. in parent link).
-1. **Click to** **"Set placement - as system"** tool.
-
-Source LCS and related joint will be moved to position and orientation of target LCS. 
 
 # Rules of making correct collisions:
 
