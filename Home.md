@@ -72,6 +72,7 @@ RobotCAD will create collision link with correct placement if you enable - "Show
 Like this.
 ![Correct collision making](https://github.com/drfenixion/freecad.cross/assets/13005708/9aaf0815-e35a-4277-bca9-0cd75bedea49)
 
+I plan to automate collision creating in future.
 
 **Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element (disabled by default). After linking collisions enable "Show Collisions" for checking correctness of collisions in FreeCAD.
 
