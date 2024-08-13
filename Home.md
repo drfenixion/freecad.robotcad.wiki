@@ -24,7 +24,7 @@ You can also import parts from other CAD systems (FreeCAD supports many formats)
 
 # "Set placement - as system" tool.
 ### Upstream docs
-[Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but without some drawbacks.
+[Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. New tool "Set placement - as system" works in a similar way but always transfer firt orienteer (second selection) to position of second orienteer (third selection) and in relate to this transfer will be moved link or joint.
 
 ### Tips:
 Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS on face.
