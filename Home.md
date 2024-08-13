@@ -63,7 +63,7 @@ Source LCS and related link will be moved to position and orientation of the joi
 
 # Rules of making correct collisions:
 
-1. Collision object must be built from origin object of Real not from link of Real.
+1. Collision object must be built from object (that object you bind as Real to link) not from Real object (because it is link with other placement).
 1. Placement of collision object must not be changed. OVERCROSS will create collision link with correct placement if you enable - "Show Collision" of robot.
 1. Collision object must be wraped by Part and therefore collision link should targets to Part. Direct linking to collision object lead to generating wrong placement of collision.
 
