@@ -61,22 +61,13 @@ Automatic way of setting MountedPlacement of link by **"Set placement - as syste
 
 Source LCS and related link will be moved to position and orientation of the joint or any other selected object. 
 
-# Rules of making correct collisions by "Box from bounding box" (sphere, cylinder):
+# Making collisions by "Box from bounding box" (sphere, cylinder):
 
-1. Collision object must be built from object (that object you bind as Real to link) not from Real of robot link (because it is FreeCAD link with other placement).
-1. Placement of object that source for collision object must be zero (if it has not zero placement reset it before use tool "Box from bounding box" (sphere, cylinder)).
-1. Collision object must be wraped by Part and therefore Collision link should targets to Part. Direct linking to collision object lead to generating wrong placement of collision.
+1. Select link or links and press "Box from bounding box" (sphere, cylinder) tool. Collisions created.
 
-RobotCAD will create collision link with correct placement if you enable - "Show Collision" of robot and link.
-
-Like this.
-![Correct collision making](https://github.com/drfenixion/freecad.cross/assets/13005708/9aaf0815-e35a-4277-bca9-0cd75bedea49)
-
-**Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element (disabled by default). After linking collisions enable "Show Collisions" for checking correctness of collisions in FreeCAD.
+**Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element (disabled by default).
 
 If you clear Collision property of Link and want to see what collision link also deleted turn off/turn on "Show Collisions" of Robot. It will deleted and recreated collision links by filling Collision properties (for visual control).
-
-I plan to automate collision creating in future.
 
 # Auto calculation mass and inertia
 1. Choose material of whole robot or individual link by tool - "Set material to whole robot or link".
