@@ -65,7 +65,7 @@ Source LCS and related link will be moved to position and orientation of the joi
 
 1. Select link or links and press "Box from bounding box" (sphere, cylinder) tool. Collisions created.
 
-**Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element (disabled by default).
+**Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element.
 
 If you clear Collision property of Link and want to see what collision link also deleted turn off/on "Show Collisions" of Robot. It will deleted collision links. This toggle also way to recreate collision links.
 
