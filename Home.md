@@ -78,7 +78,7 @@ It is all you need to do for calculating mass and inertia.
 **Tip:**: Setted inertia can be very small and you will not see it in link properties (because of limit on the number of decimal places), but you must see mass after successed inertia calculation. Also command will throw red messages if something wend wrong.
 
 # Tutorials (russian language, use translator):
-[Robocar step by step (russian language with a lot of screenshots)](https://vk.com/@robotforge-robotelezhka-po-shagam-chast-1-rukovodstvo-po-robotcad-pod) 
+[Robocar step by step (a lot of screenshots)](https://vk.com/@robotforge-robotelezhka-po-shagam-chast-1-rukovodstvo-po-robotcad-pod) 
 
 [Install to Ubuntu](https://vk.com/@robotforge-ustanovka-robotcad-na-ubuntu-2204)
 
