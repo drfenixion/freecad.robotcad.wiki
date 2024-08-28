@@ -80,6 +80,10 @@ It is all you need to do for calculating mass and inertia.
 # Tutorials (russian language, use translator):
 [Robocar step by step (a lot of screenshots)](https://vk.com/@robotforge-robotelezhka-po-shagam-chast-1-rukovodstvo-po-robotcad-pod) 
 
+[STEP file to robot in simulation](https://www.youtube.com/watch?v=yfV8zHT6Ynw) - video
+
+[Custom multicopter model to simulation, PX4+ROS2+Gazebo](https://vk.com/@robotforge-kak-sdelat-svou-model-multikoptera-i-zapustit-ee-v-simulyaci)
+
 [Install to Ubuntu](https://vk.com/@robotforge-ustanovka-robotcad-na-ubuntu-2204)
 
 [Install to Windows via WSL](https://vk.com/@robotforge-ustanovka-robotcad-na-windows-cherez-wsl-2)
