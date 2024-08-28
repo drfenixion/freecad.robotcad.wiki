@@ -82,7 +82,7 @@ It is all you need to do for calculating mass and inertia.
 
 [STEP file to robot in simulation](https://www.youtube.com/watch?v=yfV8zHT6Ynw) - video
 
-[Custom multicopter model to simulation, PX4+ROS2+Gazebo](https://vk.com/@robotforge-kak-sdelat-svou-model-multikoptera-i-zapustit-ee-v-simulyaci)
+[Custom multicopter model to simulation, PX4 + ROS2 + Gazebo](https://vk.com/@robotforge-kak-sdelat-svou-model-multikoptera-i-zapustit-ee-v-simulyaci)
 
 [Install to Ubuntu](https://vk.com/@robotforge-ustanovka-robotcad-na-ubuntu-2204)
 
