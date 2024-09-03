@@ -13,8 +13,8 @@ You can also import parts from other CAD systems (FreeCAD supports many formats)
 1. Fill Links properties: Real, Visual
 **Tip:** Real and Visual can be same object.
 1. Fill Joints with Links (parent, child)
-1. Do "Set placement" of "Origin" of joint.  
-1. Do "Set placement" of "Mounted placement" of link (optional). This is necessary if the zero coordinate of the object is not at the junction position or necessary to correct orientation of link.
+1. Do "Set placement - as system" or "Set placement - by orienteer"  of "Origin" of joint.  
+1. Do "Set placement - as system" of "Mounted placement" of link (optional). This is necessary if the zero coordinate of the object is not at the junction position or necessary to correct orientation of link.
 1. Create Collisions based on tool - "Box from bounded box" (or sphere, cylinder). 
 1. Choose material of whole robot or individual links
 1. Use mass and inertia auto calculation tool. **Tip:** Do it before export (because project changes can influence to inertia).
