@@ -67,7 +67,7 @@ Source LCS and related link will be moved to position and orientation of the joi
 
 **Tip:** you can enable or disable display of generated collisions in FreeCAD by changing "Show Collisions" option in Robot element.
 
-If you clear Collision property of Link and want to see what collision link also deleted turn off/on "Show Collisions" of Robot. It will deleted collision links. This toggle also way to recreate collision links.
+If you clear Collision property of Link and want to see what collision link also deleted turn off/on "Show Collisions" of Robot. It will delete collision links. This toggle also way to recreate collision links if you have binded new collision objects.
 
 # Auto calculation mass and inertia
 1. Choose material of whole robot or individual link by tool - "Set material to whole robot or link".
