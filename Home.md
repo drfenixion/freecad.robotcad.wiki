@@ -9,7 +9,7 @@ You can also import parts from other CAD systems (FreeCAD supports many formats)
 ### RobotCAD (OVERCROSS) workbench
 1. Create Robot 
 1. Create Links and Joints. 
-**Tip:** enable "show all" in links properties and fill Label and Label2 (Label 2 used as name of link in joint and as fixed_frame in RViz if link is root).
+**Tip:** enable "show all" in links properties and fill Label and Label2 (Label 2 used as name of link, joint in URDF).
 1. Fill Links properties: Real, Visual
 **Tip:** Real and Visual can be same object.
 1. Fill Joints with Links (parent, child)
