@@ -36,7 +36,7 @@ The Origin property of the joint, which will then be the origin tag of the expor
 
 You can directly change Origin of joints (click to ellipsis at property, change and click to apply).
 
-Automatic ways of setting Origin of joint by:
+**Automatic ways of setting Origin of joint by:**
 
 **"Set placement - by orienteer"** tool.
 **Select** (with pressed Ctrl):
@@ -45,7 +45,7 @@ Automatic ways of setting Origin of joint by:
 
 Joint will be moved to placement of target LCS.
 
-OR
+**OR**
 
 **"Set placement - as system"** tool.
 
