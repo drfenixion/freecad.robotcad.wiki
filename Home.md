@@ -73,7 +73,7 @@ Automatic way of setting MountedPlacement of link by **"Set placement - as syste
 1. **joint** or any object (f.e. LCS)
 1. **Click to** **"Set placement - as system"** tool.
 
-Source LCS will be moved to placement of target joint or any other selected object (f.e. LCS) and related link will be moved relative to source LCS. Source LCS and Link will in same relative placement as before move.
+Source LCS will be moved to placement of target joint or any other selected object (f.e. LCS) and related link will be moved relative to source LCS. Source LCS and link will in same relative placement as before move.
 
 # Making collisions by "Box from bounding box" (sphere, cylinder):
 
