@@ -28,6 +28,8 @@ You can also import parts from other CAD systems (FreeCAD supports many formats)
 
 New tool "Set placement - as system" works in a similar way but always transfer firt orienteer (second selection) to position of second orienteer (third selection) and in relate to this transfer will be moved link or joint.
 
+Fist **Set Origin of join** and after (optional) **Set MountedPlacement of link**.
+
 ### Tips:
 Usage of face as reference for LCS - "Inertia" attachment type can help in some cases where need to place LCS on face.
 
