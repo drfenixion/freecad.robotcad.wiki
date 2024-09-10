@@ -36,7 +36,18 @@ The Origin property of the joint, which will then be the origin tag of the expor
 
 You can directly change Origin of joints (click to ellipsis at property, change and click to apply).
 
-Automatic way of setting Origin of joint by **"Set placement - as system"** tool.
+Automatic ways of setting Origin of joint by:
+
+**"Set placement - by orienteer"** tool.
+**Select** (with pressed Ctrl):
+1. **joint**,
+1. **LCS** (target) where joint should be,
+
+Joint will be moved to placement of target LCS.
+
+OR
+
+**"Set placement - as system"** tool.
 
 **Select** (with pressed Ctrl):
 1. **joint**,
@@ -44,7 +55,7 @@ Automatic way of setting Origin of joint by **"Set placement - as system"** tool
 1. **LCS** (target) anywhere (f.e. in parent link).
 1. **Click to** **"Set placement - as system"** tool.
 
-Source LCS and related joint will be moved to position and orientation of target LCS. 
+Source LCS and related joint will be moved to position and orientation of target LCS. Source LCS and Joint will hold their relative placement after move.
 
 ### **Set MountedPlacement of link**.
 The MountedPlacement is used to bring the shapes that constitute the link to the correct position. This placement is the transform from the origin of the shape to the location of the joint that is parent of this link.
