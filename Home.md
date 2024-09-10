@@ -39,6 +39,7 @@ You can directly change Origin of joints (click to ellipsis at property, change 
 **Automatic ways of setting Origin of joint by:**
 
 **"Set placement - by orienteer"** tool.
+
 **Select** (with pressed Ctrl):
 1. **joint**,
 1. **LCS** (target) where joint should be,
