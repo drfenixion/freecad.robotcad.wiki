@@ -56,7 +56,7 @@ Joint will be moved to placement of target LCS.
 1. **LCS** (target) anywhere (f.e. in parent link).
 1. **Click to** **"Set placement - as system"** tool.
 
-Source LCS and related joint will be moved to position and orientation of target LCS. Source LCS and Joint will hold their relative placement after move.
+Source LCS and will be moved to placement of target LCS and related Joint will be moved relative to source LCS. Source LCS and Joint will hold their relative placement after move.
 
 ### **Set MountedPlacement of link**.
 The MountedPlacement is used to bring the shapes that constitute the link to the correct position. This placement is the transform from the origin of the shape to the location of the joint that is parent of this link.
