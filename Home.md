@@ -104,6 +104,6 @@ It is all you need to do for calculating mass and inertia.
 
 [Other tutorials](https://vk.com/@robotforge-freecad-overcross-uchebka)
 
-#Core principles:
+# Core principles:
 
 [Core principles inherited from CROSS](https://github.com/galou/freecad.cross/wiki/Core-Principles)
