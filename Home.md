@@ -12,6 +12,7 @@ You can also import parts from other CAD systems (FreeCAD supports many formats)
 **Tip:** enable "show all" in links properties and fill Label and Label2 (Label 2 used as name of link, joint in URDF).
 1. Fill Links properties: Real, Visual
 **Tip:** Real and Visual can be same object.
+**Tip:** Only one solid body for link supported currently. Also nested parts in other parts with non-zero placement used as Real, Visual, Collision are not supported.
 1. Fill Joints with Links (parent, child)
 1. Do "Set placement - as system" or "Set placement - by orienteer"  of "Origin" of joint.  
 1. Do "Set placement - as system" of "Mounted placement" of link (optional). This is necessary if the zero coordinate of the object is not at the junction position or necessary to correct orientation of link.
