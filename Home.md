@@ -92,7 +92,7 @@ Select any face (it will be sit place of sensor body link) of sensor pedestal li
 <img width="1100" height="800" alt="robotcad_correction_of_mountedplacement_of_sensor_body_link1" src="https://github.com/user-attachments/assets/c618ff25-e88e-474d-9bb2-0bc0dca35d01" />
 
 
-In many cases after align X-axis (red) you also should align Z-axis (blue). You should rotate that join (parent joint of sensor body link) by X-axis (red) and align Z-axis (blue) to top.
+In many cases after align X-axis (red) you also should align Z-axis (blue). You should rotate that joint (parent joint of sensor body link) by X-axis (red) and align Z-axis (blue) to top.
 
 Correct position of parent joint of sensor body link is X-axis see to forward of sensor, Z-axis see to top of sensor. Like at screenshoot (sensor on front face of pedestal).
 
