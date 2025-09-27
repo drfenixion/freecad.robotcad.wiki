@@ -88,15 +88,17 @@ Set placement of sensor body link with "Set placement - sensor" tool.
 Select any face (it will be sit place of sensor body link) of sensor pedestal link and any face of sensor body link, click "Set placement of sensor" tool (that links must be in joint before). It will orientate parent joint of sensor body link and X-axis (red) will see to forward of sensor. 
 
 (Optional) If X-axis (red) see to back rotate parent joint of sensor body link by Y-axis, in that case you also should correct Mounted Placement of Sensor body link by "Set placement - as group" tool and 2 LCS (one on sensor body link back face and second on sensor pedestal link face for sensor). See example of sensor placed on side face of sensor pedestal where used "Set placement - as group" for correction of MountedPlacement.
-<img width="1728" height="1113" alt="robotcad_correction_of_mountedplacement_of_sensor_body_link1" src="https://github.com/user-attachments/assets/c618ff25-e88e-474d-9bb2-0bc0dca35d01" />
+
+<img width="1100" height="800" alt="robotcad_correction_of_mountedplacement_of_sensor_body_link1" src="https://github.com/user-attachments/assets/c618ff25-e88e-474d-9bb2-0bc0dca35d01" />
 
 
 In many cases after align X-axis (red) you also should align Z-axis (blue). You should rotate that join (parent joint of sensor body link) by X-axis (red) and align Z-axis (blue) to top.
 
 Correct position of parent joint of sensor body link is X-axis see to forward of sensor, Z-axis see to top of sensor. Like at screenshoot (sensor on front face of pedestal).
-<img width="1728" height="1113" alt="robotcad_sensor_orientation2" src="https://github.com/user-attachments/assets/bc45cc8b-a0e2-44d7-ac00-499bc632f5b4" />
 
+<img width="1100" height="800" alt="robotcad_sensor_orientation2" src="https://github.com/user-attachments/assets/bc45cc8b-a0e2-44d7-ac00-499bc632f5b4" />
 
+You see 2 different examples (sensor on side face of pedestal and sensor on front face of pedestal) on screens.
 
 
 Add any sensor for links (from sensors tool) to sensor body link.
