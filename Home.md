@@ -103,7 +103,7 @@ You see 2 different examples (sensor on side face of pedestal and sensor on fron
 
 Add any sensor for links (from sensors tool) to sensor body link.
 
-Now you able to see your sensor view in Gazebo (after generate and run package). For some sensors like Camera also created autobinding to ROS2 and you will see sensor topic in ROS2. For other sensors you should add binding of sensor from Gazebo to ROS2 in launch file.
+Now you able to see your sensor view in Gazebo (after generate and run package). Some sensors, such as the camera, are also automatically binded to ROS2 (bind is in launch file), and you will see the sensors topics in ROS2. For other sensors, you need to add the binding of the sensor from Gazebo to ROS2 in the launch file manually.
 
 # Making collisions by "Box from bounding box" (sphere, cylinder):
 
