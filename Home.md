@@ -85,7 +85,7 @@ Any robot link -> sensor pedestal link (optional) -> sensor body link.
 Set placement of sensor pedestal link with any Set placemnt tools.
 
 Set placement of sensor body link with "Set placement - sensor" tool. 
-Select any face (it will be sit place of sensor body link) of sensor pedestal link and any face of sensor body link, click "Set placement of sensor" tool (that links must be in joint before). It will orientate parent join of sensor body link and X-axis (red) will see to forward of sensor. 
+Select any face (it will be sit place of sensor body link) of sensor pedestal link and any face of sensor body link, click "Set placement of sensor" tool (that links must be in joint before). It will orientate parent joint of sensor body link and X-axis (red) will see to forward of sensor. 
 
 (Optional) If X-axis (red) see to back rotate parent joint of sensor body link by Y-axis, in that case you also should correct Mounted Placement of Sensor body link by "Set placement - as group" tool and 2 LCS (one on sensor body link back face with and second on sensor pedestal link face for sensor). See example of sensor placed on side face of sensor pedestal where used "Set placement - as group" for correction of MountedPlacement.
 <img width="1728" height="1113" alt="robotcad_correction_of_mountedplacement_of_sensor_body_link1" src="https://github.com/user-attachments/assets/c618ff25-e88e-474d-9bb2-0bc0dca35d01" />
