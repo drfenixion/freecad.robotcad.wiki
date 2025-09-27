@@ -77,13 +77,15 @@ Automatic way of setting MountedPlacement of link by **"Set placement - as syste
 Source LCS will be moved to placement of target joint or any other selected object (f.e. LCS) and related link will be moved relative to source LCS. Source LCS and link will in same relative placement as before move.
 
 ### Set placement of sensor
-Add sensor link (sensor body) and sensor pedestal (sensor stand for convenience of placement) - optional. Connect (with joints) links in next way:
+Add sensor link (sensor body) and sensor pedestal (sensor stand for convenience of placement) - optional. 
+
+Connect (with joints) links in next way:
 Any robot link -> sensor pedestal link (optional) -> sensor body link.
 
 Set placement of sensor pedestal link with any Set placemnt tools.
 
 Set placement of sensor body link with "Set placement of sensor" tool. 
-Select any face (it will be place of sensor body link) of sensor pedestal link and any face (it will be back of sensor) of sensor body link, click "Set placement of sensor" tool. It will orientate parent join of sensor body link and X-axis (red) will be see to forward of sensor (that is correct - X-axis is seeing to forward and sensor will see in that way). 
+Select any face (it will be place of sensor body link) of sensor pedestal link and any face (it will be back of sensor) of sensor body link, click "Set placement of sensor" tool (that links must be in joint). It will orientate parent join of sensor body link and X-axis (red) will be see to forward of sensor (that is correct - X-axis is seeing to forward and sensor will see in that way). 
 But in many cases, the sensor will be on its side and you need to turn it. You should rotate that join (parent joint of sensor body link) by X-axis (red) and align Z-axis (blue) to top.
 
 Add any sensor for links (from sensors tool) to sensor body link.
