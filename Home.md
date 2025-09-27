@@ -84,13 +84,24 @@ Any robot link -> sensor pedestal link (optional) -> sensor body link.
 
 Set placement of sensor pedestal link with any Set placemnt tools.
 
-Set placement of sensor body link with "Set placement of sensor" tool. 
-Select any face (it will be place of sensor body link) of sensor pedestal link and any face (it will be back of sensor) of sensor body link, click "Set placement of sensor" tool (that links must be in joint). It will orientate parent join of sensor body link and X-axis (red) will be see to forward of sensor (that is correct - X-axis is seeing to forward and sensor will see in that way). 
-But in many cases, the sensor will be on its side and you need to turn it. You should rotate that join (parent joint of sensor body link) by X-axis (red) and align Z-axis (blue) to top.
+Set placement of sensor body link with "Set placement - sensor" tool. 
+Select any face (it will be sit place of sensor body link) of sensor pedestal link and any face of sensor body link, click "Set placement of sensor" tool (that links must be in joint before). It will orientate parent join of sensor body link and X-axis (red) will see to forward of sensor. 
+
+(Optional) If X-axis (red) see to back rotate parent joint of sensor body link by Y-axis, in that case you also should correct Mounted Placement of Sensor body link by "Set placement - as group" tool and 2 LCS (one on sensor body link back face with and second on sensor pedestal link face for sensor). See example of sensor placed on side face of sensor pedestal where used "Set placement - as group" for correction of MountedPlacement.
+<img width="1728" height="1113" alt="robotcad_correction_of_mountedplacement_of_sensor_body_link1" src="https://github.com/user-attachments/assets/c618ff25-e88e-474d-9bb2-0bc0dca35d01" />
+
+
+In many cases after align X-axis (red) you also should align Z-axis (blue). You should rotate that join (parent joint of sensor body link) by X-axis (red) and align Z-axis (blue) to top.
+
+Correct position of parent joint of sensor body link is X-axis see to forward of sensor, Z-axis see to top of sensor. Like at screenshoot (sensor on from face of pedestal).
+<img width="1728" height="1113" alt="robotcad_sensor_orientation2" src="https://github.com/user-attachments/assets/bc45cc8b-a0e2-44d7-ac00-499bc632f5b4" />
+
+
+
 
 Add any sensor for links (from sensors tool) to sensor body link.
 
-Now you will able to see your sensor view in Gazebo (after generate and run package). For some sensors like Camera also created autobinding to ROS2 and you will see sensor topic in ROS2. For other sensors you should add binding of sensor from Gazebo to ROS2 in launch file.
+Now you able to see your sensor view in Gazebo (after generate and run package). For some sensors like Camera also created autobinding to ROS2 and you will see sensor topic in ROS2. For other sensors you should add binding of sensor from Gazebo to ROS2 in launch file.
 
 # Making collisions by "Box from bounding box" (sphere, cylinder):
 
