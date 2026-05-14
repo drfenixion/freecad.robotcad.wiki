@@ -22,11 +22,11 @@ You can also import parts from other CAD systems (FreeCAD supports many formats)
 1. (optional) Use "External extended code generator" tool. It will generate startup script and docker related code with all dependencies (in that case you dont need to install ROS2 or Gazebo manually).
     1. Run: ```cd docker/iron && bash run_basic.bash``` in generated project . It will build and run container with project and let you container shell. After you can run Gazebo by ROS2 launcher. See README.md generated in package.
 
-# "Set placement - as system" tool.
+# "Set placement - as group" tool.
 ### Upstream docs
 [Command-SetPlacement](https://github.com/galou/freecad.cross/wiki/Command-SetPlacement) - docs of old "Set Placement" (deprecated) tool. 
 
-New tool "Set placement - as system" works in a similar way but always transfer firt orienteer (second selection) to position of second orienteer (third selection) and in relate to this transfer will be moved link or joint.
+New tool "Set placement - as group" works in a similar way but always transfer firt orienteer (second selection) to position of second orienteer (third selection) and in relate to this transfer will be moved link or joint.
 
 Fist **Set Origin of join** and after (optional) **Set MountedPlacement of link**.
 
@@ -71,7 +71,7 @@ Automatic way of setting MountedPlacement of link by **"Set placement - as syste
 1. **link**, 
 1. **LCS** (source) (point where joint must be connect to shape of this link, orientation of LCS will be orientation of this link), 
 1. **joint** or any object (f.e. LCS)
-1. **Click to** **"Set placement - as system"** tool.
+1. **Click to** **"Set placement - as group"** tool.
 
 Source LCS will be moved to placement of target joint or any other selected object (f.e. LCS) and related link will be moved relative to source LCS. Source LCS and link will in same relative placement as before move.
 
