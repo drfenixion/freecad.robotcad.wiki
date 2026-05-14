@@ -6,7 +6,7 @@ Like this - ![parts](https://github.com/drfenixion/freecad.overcross/assets/1300
 You can also import parts from other CAD systems (FreeCAD supports many formats).
 
 
-### RobotCAD (OVERCROSS) workbench
+### RobotCAD workbench
 1. Create Robot 
 1. Create Links and Joints. 
 1. Fill Links properties: Real, Visual
