@@ -120,6 +120,13 @@ It is all you need to do for calculating mass and inertia.
 
 **Tip:**: Setted inertia can be very small and you will not see it in link properties (because of limit on the number of decimal places), but you must see mass after successed inertia calculation. Also command will throw red messages if something wend wrong.
 
+# Converter Assembly WB to RobotCAD structure.
+It is alternative way to create RobotCAD structure. Just select Assembly and press Robot tool.
+
+# Core principles and terms:
+
+[Core principles inherited from CROSS](https://github.com/galou/freecad.cross/wiki/Core-Principles)
+
 # Tutorials (russian language, use translator):
 [Robocar step by step (a lot of screenshots)](https://vk.com/@robotforge-robotelezhka-po-shagam-chast-1-rukovodstvo-po-robotcad-pod) 
 
@@ -133,6 +140,4 @@ It is all you need to do for calculating mass and inertia.
 
 [Other tutorials](https://vk.com/@robotforge-freecad-overcross-uchebka)
 
-# Core principles:
 
-[Core principles inherited from CROSS](https://github.com/galou/freecad.cross/wiki/Core-Principles)
